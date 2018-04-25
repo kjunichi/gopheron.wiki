@@ -1,9 +1,9 @@
 # Overview
 
 ```txt
-client.js <--+--> gopheron.go <-> gopheron_view.js <==> main.js
-             |
-gopheronrc <-+
+client.js <--+--> gopheron.go <-+-> gopheron_view.js <==> main.js
+             |                  |                           ^
+gopheronrc <-+                  +---------------------------+
 
 <-> : socket.io
 <=> : ipc
