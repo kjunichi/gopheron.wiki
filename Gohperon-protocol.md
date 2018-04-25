@@ -1,3 +1,14 @@
+# Overview
+
+```txt
+client.js <--+--> gopheron.go <-> gopheron_view.js <==> main.js
+             |
+gopheronrc <-+
+
+<-> : socket.io
+<=> : ipc
+```
+
 # External Commands
 
 ## gopher send
@@ -7,6 +18,10 @@ show messages.
 ## gopher stop
 
 stop moving.
+
+## gopher front
+
+bring to front.
 
 # Internal Commands
 
@@ -18,6 +33,9 @@ show messages.
 
 stop moving.
 
+## front
+
+bring to front.
 
 ```txt
                                          
